@@ -1,0 +1,12 @@
+body{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+img{
+    border-radius: 10px;
+}
+h1{
+    color: #242;
+    font-family: fantasy;
+}
